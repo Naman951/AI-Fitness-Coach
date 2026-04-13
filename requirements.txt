@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain_groq
+pandas
+langchain
+langchain-core
+python-dotenv
+schedule
+requests
